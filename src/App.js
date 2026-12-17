@@ -5,7 +5,7 @@ import './App.css';
 
 const sampleVideos = [
   {
-    url: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4',
+    url: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
     channel: 'emimuniz',
     description: 'Vídeo de exemplo para a demo voltar a aparecer',
     song: 'Som original',
@@ -14,7 +14,7 @@ const sampleVideos = [
     shares: 5,
   },
   {
-    url: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4',
+    url: 'https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4',
     channel: 'emimuniz',
     description: 'Role para ver o próximo vídeo',
     song: 'Som original',
@@ -23,7 +23,7 @@ const sampleVideos = [
     shares: 9,
   },
   {
-    url: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4',
+    url: 'https://test-videos.co.uk/vids/sintel/mp4/h264/360/Sintel_360_10s_1MB.mp4',
     channel: 'emimuniz',
     description: 'Demo do clone feita em React',
     song: 'Som original',
@@ -32,7 +32,7 @@ const sampleVideos = [
     shares: 17,
   },
   {
-    url: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4',
+    url: 'https://test-videos.co.uk/vids/jellyfish/mp4/h264/360/Jellyfish_360_10s_1MB.mp4',
     channel: 'emimuniz',
     description: 'Curtidas e comentários de exemplo',
     song: 'Som original',
